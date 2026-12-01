@@ -1,5 +1,11 @@
 ---
 news:
+  - start_date: 2021-06-18
+    end_date: 2016-06-29
+    title: 《내 마음을 엮어주오》, 공공미술 프로젝트 〈바람산 연립〉 연계 전시
+    venue: 신촌문화발전소 일대, 서울
+    link: https://artlamp.org/exhibitions/?bmode=view&idx=7082964&utm_source=chatgpt.com
+    category: 전시
   - start_date: 2026-11-22
     end_date: 2026-11-22
     title: '<농담과 유머: 미학적 작동으로서의 코미디 PART Ⅱ> 아무렇지도 않기에는 아무렇지도 않아서'
