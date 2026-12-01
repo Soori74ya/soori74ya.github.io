@@ -54,8 +54,10 @@ ko:
     - title: 2020 Preview
       url: https://www.youtube.com/watch?v=-l71wj89qyQ
   critics:
-    - title: 2019 아트신_김민관 편집장
+    - title: 2019 아트신_김민관 편집장 《통제된/되는 감각》
       url: https://www.artscene.co.kr/1715
+    - title: 2019 아트신_김민관 편집장 《극장을 구성하는 두 개의 안무》
+      url: https://www.artscene.co.kr/1716?fbclid=IwY2xjawV7E3tleHRuA2FlbQIxMQBwZG9mBXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR_4Z-bzP0JAwXU-TIlzydIZWuw_1zLe77KJhN4JUmHobbVYpnpvT3uzd9_eZA_aem_VqPWqppFcvmWowRLTY3nYw
     - title: 2019 독립예술웹진_김윤진
       url: https://indienbob.tistory.com/1141
   images:
