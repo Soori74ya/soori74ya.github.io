@@ -258,6 +258,12 @@ news:
     venue: 예술의전당 자유소극장 · 국립현대무용단
     link: https://www.kncdc.kr/ko/performance/detail?boardMasterSeq=1&boardSeq=1182&pgm=info#
     category: 재공연
+  - start_date: 2020-04-29
+    end_date: ''
+    title: '써클랜즈: 프리-서치'
+    venue: 스페이스 소마
+    link: https://www.instagram.com/cir_cle_lens/
+    category: 워크숍
   - start_date: 2019-12-18
     end_date: 2019-12-21
     title: 나는 그 사람이 느끼는 것을 생각한다
