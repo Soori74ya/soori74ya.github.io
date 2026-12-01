@@ -318,6 +318,12 @@ news:
     venue: Movement research in New York
     link: ''
     category: 레지던시
+  - start_date: 2016-11-18
+    end_date: ''
+    title: '서커스 창작집단 봉앤줄의 첫번째 공연 <컨템포러리 서커스 봉앤줄> : 소리에 타기'
+    venue: 메리홀 소극장
+    link: https://www.facebook.com/photo.php?fbid=319764791722559&set=a.947329199946979&type=3
+    category: 협업작
   - start_date: 2016-09-24
     end_date: 2016-10-01
     title: I want to cry, but I'm not sad
