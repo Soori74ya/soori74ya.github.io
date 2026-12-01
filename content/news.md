@@ -292,7 +292,7 @@ news:
     end_date: ''
     title: Monthly Performance
     venue: 서대문구 남가좌동 346-24 지하1
-    link: <iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fphoto%2F%3Ffbid%3D424358921262444%26set%3Da.401756678811746&show_text=true&width=500" width="500" height="609" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+    link: https://www.facebook.com/photo.php?fbid=424358921262444&set=a.401756678811746&type=3
     category: 리서치
   - start_date: 2017-02-23
     end_date: 2017-02-23
