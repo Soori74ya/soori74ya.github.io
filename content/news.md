@@ -1,11 +1,5 @@
 ---
 news:
-  - start_date: 2021-06-18
-    end_date: 2016-06-29
-    title: 《내 마음을 엮어주오》, 공공미술 프로젝트 〈바람산 연립〉 연계 전시
-    venue: 신촌문화발전소 일대, 서울
-    link: https://artlamp.org/exhibitions/?bmode=view&idx=7082964&utm_source=chatgpt.com
-    category: 전시
   - start_date: 2026-11-22
     end_date: 2026-11-22
     title: '<농담과 유머: 미학적 작동으로서의 코미디 PART Ⅱ> 아무렇지도 않기에는 아무렇지도 않아서'
@@ -216,6 +210,12 @@ news:
     venue: 예술의전당 자유소극장
     link: https://www.kncdc.kr/ko/performance/detail?boardMasterSeq=1&boardSeq=1305&pgm=info#
     category: 재공연
+  - start_date: 2021-06-18
+    end_date: 2016-06-29
+    title: 《내 마음을 엮어주오》, 공공미술 프로젝트 〈바람산 연립〉 연계 전시
+    venue: 신촌문화발전소 일대, 서울
+    link: https://artlamp.org/exhibitions/?bmode=view&idx=7082964&utm_source=chatgpt.com
+    category: 전시
   - start_date: 2021-06-06
     end_date: 2021-09-12
     title: 서울국제안무워크숍X안무렉처시리즈 《느낌-안무》
@@ -288,6 +288,12 @@ news:
     venue: 광주 바림(BARIM)
     link: https://barimart.wordpress.com/archive/
     category: 레지던시
+  - start_date: 2017-04-25
+    end_date: ''
+    title: 먼쓸리퍼포먼스
+    venue: 서대문고 남가좌동 346-24 지하1
+    link: <iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fphoto%2F%3Ffbid%3D424358921262444%26set%3Da.401756678811746&show_text=true&width=500" width="500" height="609" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+    category: 리서치
   - start_date: 2017-02-23
     end_date: 2017-02-23
     title: 'Walking Talking: 뉴욕 거리 토크 2017 SDC-MR 교환 프로그램 · 장혜진- 황수현 대화'
