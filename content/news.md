@@ -216,17 +216,23 @@ news:
     venue: 신촌문화발전소 일대, 서울
     link: https://artlamp.org/exhibitions/?bmode=view&idx=7082964&utm_source=chatgpt.com
     category: 전시
+  - start_date: 2021-03-10
+    end_date: 2021-03-18
+    title: '[상반기] 전문 무용수 대상 오픈 클래스 : Movement re-search'
+    venue: 국립현대무용단
+    link: https://www.instagram.com/p/CbJR2VRvWBg/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==
+    category: 워크숍
   - start_date: 2021-06-06
     end_date: 2021-09-12
     title: 서울국제안무워크숍X안무렉처시리즈 《느낌-안무》
     venue: 서울무용센터
     link: https://www.instagram.com/p/CO1WRNnJLMi/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==
     category: 워크숍
-  - start_date: 2021-03-10
-    end_date: 2021-03-18
-    title: '[상반기] 전문 무용수 대상 오픈 클래스 : Movement re-search'
-    venue: 국립현대무용단
-    link: https://www.instagram.com/p/CbJR2VRvWBg/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==
+  - start_date: 2021-06-24
+    end_date: ''
+    title: "국립현대무용단 <스텝업> '검정감각 360' 워크숍 : 소리, 움직임 그리고 관계"
+    venue: 예술의전당 내 국립예술단체 공연연습장
+    link: https://www.instagram.com/p/CQLU0BkJ_7S/?img_index=1
     category: 워크숍
   - start_date: 2021-02-01
     end_date: ''
