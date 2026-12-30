@@ -133,6 +133,7 @@ main {
     height: auto;
     overflow-y: scroll;
     border-top: var(--border);
+    scrollbar-width: none;
 }
 
 .menus {
