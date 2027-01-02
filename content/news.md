@@ -1,5 +1,11 @@
 ---
 news:
+  - start_date: 2026-12-21
+    end_date: ''
+    title: SPECIAL ISSUE 국내 공연예술계 결산
+    venue: 객석
+    link: https://auditorium.kr/2026/12/special-issue-%ea%b5%ad%eb%82%b4-%ea%b3%b5%ec%97%b0%ec%98%88%ec%88%a0%ea%b3%84-%ea%b2%b0%ec%82%b0/
+    category: 기사
   - start_date: 2026-11-22
     end_date: 2026-11-22
     title: '<농담과 유머: 미학적 작동으로서의 코미디 PART Ⅱ> 아무렇지도 않기에는 아무렇지도 않아서'
